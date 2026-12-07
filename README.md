@@ -8,7 +8,7 @@ Most goal-setting starts with "more": more discipline, more hustle, a bigger num
 
 The Strategy Sprint starts somewhere else. With what you want to be free of, and what you want to be free to do. Then it asks what you're willing to pay for that life, down to 4 habits you can check at noon. Done by noon? The day is won. The afternoon is yours, fresh and unclaimed. 🐯
 
-Free. No sign-up. Install below, then type `/strategy-sprint`. Or print the one-page template and use a pen.
+Free. No sign-up. Install below, then type `/strategy-sprint`. Or print the [one-page PDF](strategy-sprint-one-page.pdf) and use a pen.
 
 Not for you if you want a 40-item goal list or a revenue target for 2030. This page holds two monthly goals and 4 habits. That's the point.
 
@@ -76,7 +76,8 @@ Then type `/strategy-sprint` in Claude Code. No dependencies.
 | File | What it is |
 |---|---|
 | `strategy-sprint.md` | The skill: the interview, the 9 answers, the page, 3 modes |
-| `template.md` | The one page, printable |
+| `template.md` | The one page, as text |
+| `strategy-sprint-one-page.pdf` | The one page, ready to print (A4) |
 
 Read the long version of the method on the blog: [Win Your Day, Protect Your Freedom: The One-Page Strategy Sprint](https://www.strategysprints.com/blog/time-freedom-for-founders-keep-your-evenings-win-your-mornings)
 
